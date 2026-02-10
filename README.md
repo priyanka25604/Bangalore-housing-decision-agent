@@ -1,4 +1,5 @@
 🏡 Bangalore Housing Decision Agent (Agentic AI – Full Stack)
+
 📌 Overview
 
 Bangalore Housing Decision Agent is an Agentic AI-powered decision support system that helps users decide whether to buy or rent a home in Bangalore using financial modeling, multi-agent reasoning, and data analytics. The system provides explainable and personalized recommendations based on user inputs and housing data.
