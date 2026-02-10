@@ -35,6 +35,7 @@ FAISS
 SQLite
 
 ⚙️ Installation & Setup
+
 pip install -r requirements.txt
 streamlit run app.py
 📊 How It Works
@@ -48,6 +49,7 @@ Financial models compute EMI and break-even point
 System outputs Buy or Rent recommendation with explanation
 
 📂 Project Structure
+
 bangalore-housing-decision-agent/
 │
 ├── app.py
@@ -56,6 +58,7 @@ bangalore-housing-decision-agent/
 ├── data/
 ├── requirements.txt
 └── README.md
+
 🎯 Use Cases
 
 Home buyers and renters
@@ -63,6 +66,7 @@ Home buyers and renters
 Real estate analytics
 
 Financial decision support
+
 
 🔮 Future Enhancements
 
