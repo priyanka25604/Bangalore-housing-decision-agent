@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+google-genai
+langgraph
+langchain
+pydantic
+requests

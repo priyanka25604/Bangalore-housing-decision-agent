@@ -1,0 +1,7 @@
+{
+  "name": "Bangalore Housing Decision Agent",
+  "description": "An agentic AI system for Buy vs Rent decisions in Bangalore, featuring locality-specific financial analysis, commute scoring, and risk assessment powered by Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
