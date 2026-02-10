@@ -1,18 +1,78 @@
+🏡 Bangalore Housing Decision Agent (Agentic AI – Full Stack)
+📌 Overview
+
+Bangalore Housing Decision Agent is an Agentic AI-powered decision support system that helps users decide whether to buy or rent a home in Bangalore using financial modeling, multi-agent reasoning, and data analytics. The system provides explainable and personalized recommendations based on user inputs and housing data.
+
+🚀 Features
+
+Buy vs Rent recommendation
+
+EMI and affordability calculation
+
+Break-even and cost-benefit analysis
+
+Multi-agent reasoning (Planner, Data, Finance, Critic agents)
+
+Interactive web interface
+
+Explainable AI outputs
+
+🛠 Tech Stack
+
+Python
+
+LangChain, LangGraph
+
+FastAPI
+
+Streamlit
+
+Pandas, NumPy
+
+FAISS
+
+SQLite
+
+⚙️ Installation & Setup
+pip install -r requirements.txt
+streamlit run app.py
+📊 How It Works
+
+User enters budget, income, and location preferences
+
+Agents analyze housing and rent data
+
+Financial models compute EMI and break-even point
+
+System outputs Buy or Rent recommendation with explanation
+
+📂 Project Structure
+bangalore-housing-decision-agent/
+│
+├── app.py
+├── agents/
+├── tools/
+├── data/
+├── requirements.txt
+└── README.md
+🎯 Use Cases
+
+Home buyers and renters
+
+Real estate analytics
+
+Financial decision support
+
+🔮 Future Enhancements
+
+Add price prediction ML models
+
+Integrate real-time housing APIs
+
+Deploy on cloud
 
 
-# Run and deploy your AI Studio app
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1H7rcnZjcfg8UjqwW-M57gxpTZ1yTEfk5
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Author
+Priyanka Bendi  
+GitHub: https://github.com/priyanka25604  
